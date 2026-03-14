@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGMA 2.0 QUOTES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <div class="input-panel">
+        <div class="header">
+            <h2>WALL OF QUOTES<span>  SIGMA 2.0</span></h2>
+        </div>
+        
+        <textarea id="quote-input" placeholder="Kata-kata hari ini..."></textarea>
+        
+        <div class="controls">
+            <input type="file" id="image-input" hidden accept="image/*">
+            <button class="btn-util" onclick="document.getElementById('image-input').click()">📷 MEDIA</button>
+            <button class="btn-main" onclick="pushToWall()">ADD UR QOUTES</button>
+        </div>
+    </div>
+
+    <div id="canvas"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
